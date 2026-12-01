@@ -36,4 +36,4 @@ Gerado por `scripts/grafo.py` a partir dos cabeçalhos, sem IA. Fica em `grafo/`
 | conjunta | 14 | 0 |
 | **Total** | **69.332** | **3.365** (4,9%) |
 
-Não resolvida = aresta que aponta para uma norma sem arquivo neste acervo, no outro ou no ctresb/leis (1.723 normas distintas). Trechos dos cabeçalhos sem norma reconhecida: 3.691. Situação calculada: 47.539 vigentes, 529 alteradas e 13.058 revogadas.
+Não resolvida = aresta que aponta para uma norma sem arquivo neste acervo, no outro ou no ctresb/leis (1.723 normas distintas). Trechos dos cabeçalhos sem norma reconhecida: 3.691. Situação calculada: 47.538 vigentes, 529 alteradas e 13.059 revogadas.
