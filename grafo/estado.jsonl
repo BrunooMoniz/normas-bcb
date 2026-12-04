@@ -49058,6 +49058,12 @@
 {"id":"bcb:comunicado:46429","caminho":"comunicados/2026/comunicado-46429.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4643","caminho":"comunicados/1995/comunicado-4643.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46430","caminho":"comunicados/2026/comunicado-46430.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46431","caminho":"comunicados/2026/comunicado-46431.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46432","caminho":"comunicados/2026/comunicado-46432.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46433","caminho":"comunicados/2026/comunicado-46433.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46434","caminho":"comunicados/2026/comunicado-46434.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46435","caminho":"comunicados/2026/comunicado-46435.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46436","caminho":"comunicados/2026/comunicado-46436.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4644","caminho":"comunicados/1995/comunicado-4644.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4645","caminho":"comunicados/1995/comunicado-4645.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4646","caminho":"comunicados/1995/comunicado-4646.md","estado":"vigente","por":[]}
@@ -55734,6 +55740,8 @@
 {"id":"bcb:resolucao-bcb:61","caminho":"resolucoes-bcb/2021/resolucao-bcb-0061.md","estado":"vigente","por":[]}
 {"id":"bcb:resolucao-bcb:610","caminho":"resolucoes-bcb/2026/resolucao-bcb-0610.md","estado":"vigente","por":[]}
 {"id":"bcb:resolucao-bcb:611","caminho":"resolucoes-bcb/2026/resolucao-bcb-0611.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-bcb:612","caminho":"resolucoes-bcb/2026/resolucao-bcb-0612.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-bcb:613","caminho":"resolucoes-bcb/2026/resolucao-bcb-0613.md","estado":"vigente","por":[]}
 {"id":"bcb:resolucao-bcb:62","caminho":"resolucoes-bcb/2021/resolucao-bcb-0062.md","estado":"revogada","por":["bcb:resolucao-bcb:464"]}
 {"id":"bcb:resolucao-bcb:63","caminho":"resolucoes-bcb/2021/resolucao-bcb-0063.md","estado":"revogada","por":["bcb:resolucao-bcb:242"]}
 {"id":"bcb:resolucao-bcb:64","caminho":"resolucoes-bcb/2021/resolucao-bcb-0064.md","estado":"vigente","por":[]}
