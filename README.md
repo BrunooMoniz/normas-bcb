@@ -31,11 +31,11 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Comunicados](comunicados/) | 44.088 | 44.088 | 43.985 | 103 | 1990 a 2026 |
+| [Comunicados](comunicados/) | 44.097 | 44.097 | 43.994 | 103 | 1990 a 2026 |
 | [Resoluções do CMN](resolucoes-cmn/) | 5.353 | 5.353 | 819 | 4.534 | 1965 a 2026 |
 | [Cartas Circulares](cartas-circulares/) | 4.076 | 4.076 | 106 | 3.970 | 1968 a 2020 |
 | [Circulares](circulares/) | 4.038 | 4.038 | 155 | 3.883 | 1965 a 2020 |
-| [Atos do Presidente](atos-do-presidente/) | 1.391 | 1.391 | 1.390 | 1 | 1994 a 2026 |
+| [Atos do Presidente](atos-do-presidente/) | 1.394 | 1.394 | 1.393 | 1 | 1994 a 2026 |
 | [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 790 | 790 | 516 | 274 | 2020 a 2026 |
 | [Atos de Diretor](atos-de-diretor/) | 706 | 706 | 704 | 2 | 1996 a 2026 |
 | [Resoluções BCB](resolucoes-bcb/) | 613 | 613 | 535 | 78 | 2020 a 2026 |
@@ -47,7 +47,7 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 | [Instruções Normativas Conjuntas](instrucoes-normativas-conjuntas/) | 4 | 4 | 0 | 4 | 2021 a 2026 |
 | [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Resoluções Coremec](resolucoes-coremec/) | 1 | 1 | 1 | 0 | 2020 a 2020 |
-| **Total** | **61.165** | **61.165** | **48.313** | **12.852** |  |
+| **Total** | **61.177** | **61.177** | **48.325** | **12.852** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -59,11 +59,11 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 
 | Áreas | Normas |
 | --- | ---: |
-| DEORF | 18.600 |
-| SECRE | 11.748 |
-| DEMAB | 10.887 |
+| DEORF | 18.602 |
+| SECRE | 11.751 |
+| DEMAB | 10.888 |
 | DEPEC | 5.053 |
-| DEPIN | 3.190 |
+| DEPIN | 3.193 |
 | DENOR | 1.612 |
 | DEASF | 1.230 |
 | PRESI | 922 |
