@@ -31,23 +31,23 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Comunicados](comunicados/) | 44.108 | 44.108 | 44.005 | 103 | 1990 a 2026 |
+| [Comunicados](comunicados/) | 44.115 | 44.115 | 44.012 | 103 | 1990 a 2026 |
 | [Resoluções do CMN](resolucoes-cmn/) | 5.353 | 5.353 | 819 | 4.534 | 1965 a 2026 |
 | [Cartas Circulares](cartas-circulares/) | 4.076 | 4.076 | 106 | 3.970 | 1968 a 2020 |
 | [Circulares](circulares/) | 4.038 | 4.038 | 155 | 3.883 | 1965 a 2020 |
 | [Atos do Presidente](atos-do-presidente/) | 1.394 | 1.394 | 1.393 | 1 | 1994 a 2026 |
 | [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 790 | 790 | 516 | 274 | 2020 a 2026 |
-| [Atos de Diretor](atos-de-diretor/) | 706 | 706 | 704 | 2 | 1996 a 2026 |
+| [Atos de Diretor](atos-de-diretor/) | 707 | 707 | 705 | 2 | 1996 a 2026 |
 | [Resoluções BCB](resolucoes-bcb/) | 613 | 613 | 535 | 78 | 2020 a 2026 |
 | [Atos Normativos Conjuntos](atos-normativos-conjuntos/) | 31 | 31 | 30 | 1 | 2003 a 2026 |
 | [Resoluções Conjuntas](resolucoes-conjuntas/) | 22 | 22 | 21 | 1 | 2020 a 2026 |
 | [Comunicados Conjuntos](comunicados-conjuntos/) | 20 | 20 | 20 | 0 | 1990 a 1993 |
 | [Decisões Conjuntas](decisoes-conjuntas/) | 20 | 20 | 19 | 1 | 1994 a 2015 |
 | [Portarias Conjuntas](portarias-conjuntas/) | 8 | 8 | 8 | 0 | 2020 a 2026 |
-| [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Instruções Normativas Conjuntas](instrucoes-normativas-conjuntas/) | 4 | 4 | 0 | 4 | 2021 a 2026 |
+| [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Resoluções Coremec](resolucoes-coremec/) | 1 | 1 | 1 | 0 | 2020 a 2020 |
-| **Total** | **61.188** | **61.188** | **48.336** | **12.852** |  |
+| **Total** | **61.196** | **61.196** | **48.344** | **12.852** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -59,11 +59,11 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 
 | Áreas | Normas |
 | --- | ---: |
-| DEORF | 18.604 |
-| SECRE | 11.751 |
-| DEMAB | 10.891 |
+| DEORF | 18.606 |
+| SECRE | 11.752 |
+| DEMAB | 10.892 |
 | DEPEC | 5.053 |
-| DEPIN | 3.198 |
+| DEPIN | 3.202 |
 | DENOR | 1.612 |
 | DEASF | 1.230 |
 | PRESI | 922 |

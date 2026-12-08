@@ -4,13 +4,13 @@ Gerado por `scripts/bcb.py --relatorio`. Índice = itens na busca de normas do B
 
 | Pasta | Tipos | Índice | Arquivos .md | Só metadados | Falhas |
 | --- | --- | ---: | ---: | ---: | ---: |
-| `comunicados/` | Comunicado | 44.108 | 44.108 | 1 | 0 |
+| `comunicados/` | Comunicado | 44.115 | 44.115 | 1 | 0 |
 | `resolucoes-cmn/` | Resolução, Resolução CMN | 5.353 | 5.353 | 8 | 0 |
 | `cartas-circulares/` | Carta Circular | 4.076 | 4.076 | 16 | 0 |
 | `circulares/` | Circular | 4.038 | 4.038 | 11 | 0 |
 | `atos-do-presidente/` | Ato do Presidente | 1.394 | 1.394 | 0 | 0 |
 | `instrucoes-normativas-bcb/` | Instrução Normativa BCB | 790 | 790 | 0 | 0 |
-| `atos-de-diretor/` | Ato de Diretor | 706 | 706 | 0 | 0 |
+| `atos-de-diretor/` | Ato de Diretor | 707 | 707 | 0 | 0 |
 | `resolucoes-bcb/` | Resolução BCB | 613 | 613 | 0 | 0 |
 | `atos-normativos-conjuntos/` | Ato Normativo Conjunto | 31 | 31 | 0 | 0 |
 | `resolucoes-conjuntas/` | Resolução Conjunta | 22 | 22 | 0 | 0 |
@@ -20,7 +20,7 @@ Gerado por `scripts/bcb.py --relatorio`. Índice = itens na busca de normas do B
 | `instrucoes-normativas-conjuntas/` | Instrução Normativa Conjunta | 4 | 4 | 0 | 0 |
 | `resolucoes-coseg/` | Resolução Coseg | 4 | 4 | 0 | 0 |
 | `resolucoes-coremec/` | Resolução Coremec | 1 | 1 | 0 | 0 |
-| **Total** | | **61.188** | **61.188** | **36** | **0** |
+| **Total** | | **61.196** | **61.196** | **36** | **0** |
 
 ## Grafo de relações
 
@@ -36,4 +36,4 @@ Gerado por `scripts/grafo.py` a partir dos cabeçalhos, sem IA. Fica em `grafo/`
 | conjunta | 14 | 0 |
 | **Total** | **69.332** | **3.365** (4,9%) |
 
-Não resolvida = aresta que aponta para uma norma sem arquivo neste acervo, no outro ou no ctresb/leis (1.723 normas distintas). Trechos dos cabeçalhos sem norma reconhecida: 3.691. Situação calculada: 47.600 vigentes, 529 alteradas e 13.059 revogadas.
+Não resolvida = aresta que aponta para uma norma sem arquivo neste acervo, no outro ou no ctresb/leis (1.723 normas distintas). Trechos dos cabeçalhos sem norma reconhecida: 3.691. Situação calculada: 47.608 vigentes, 529 alteradas e 13.059 revogadas.
