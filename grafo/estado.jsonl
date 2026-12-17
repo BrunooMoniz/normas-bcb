@@ -1145,6 +1145,7 @@
 {"id":"bcb:ato-do-presidente:1395","caminho":"atos-do-presidente/2026/ato-do-presidente-1395.md","estado":"vigente","por":[]}
 {"id":"bcb:ato-do-presidente:1396","caminho":"atos-do-presidente/2026/ato-do-presidente-1396.md","estado":"vigente","por":[]}
 {"id":"bcb:ato-do-presidente:1397","caminho":"atos-do-presidente/2026/ato-do-presidente-1397.md","estado":"vigente","por":[]}
+{"id":"bcb:ato-do-presidente:1398","caminho":"atos-do-presidente/2026/ato-do-presidente-1398.md","estado":"vigente","por":[]}
 {"id":"bcb:ato-do-presidente:14","caminho":"atos-do-presidente/1994/ato-do-presidente-0014.md","estado":"vigente","por":[]}
 {"id":"bcb:ato-do-presidente:140","caminho":"atos-do-presidente/1994/ato-do-presidente-0140.md","estado":"vigente","por":[]}
 {"id":"bcb:ato-do-presidente:141","caminho":"atos-do-presidente/1994/ato-do-presidente-0141.md","estado":"vigente","por":[]}
@@ -49131,6 +49132,10 @@
 {"id":"bcb:comunicado:46492","caminho":"comunicados/2026/comunicado-46492.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46493","caminho":"comunicados/2026/comunicado-46493.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46494","caminho":"comunicados/2026/comunicado-46494.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46495","caminho":"comunicados/2026/comunicado-46495.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46496","caminho":"comunicados/2026/comunicado-46496.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46497","caminho":"comunicados/2026/comunicado-46497.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46498","caminho":"comunicados/2026/comunicado-46498.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4650","caminho":"comunicados/1995/comunicado-4650.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4651","caminho":"comunicados/1995/comunicado-4651.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4652","caminho":"comunicados/1995/comunicado-4652.md","estado":"vigente","por":[]}
@@ -55202,6 +55207,7 @@
 {"id":"bcb:instrucao-normativa-bcb:794","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0794.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:795","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0795.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:796","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0796.md","estado":"vigente","por":[]}
+{"id":"bcb:instrucao-normativa-bcb:797","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0797.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:8","caminho":"instrucoes-normativas-bcb/2020/instrucao-normativa-bcb-0008.md","estado":"revogada","por":["bcb:instrucao-normativa-bcb:49"]}
 {"id":"bcb:instrucao-normativa-bcb:80","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0080.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:81","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md","estado":"alterada","por":["bcb:instrucao-normativa-bcb:329","bcb:instrucao-normativa-bcb:396","bcb:instrucao-normativa-bcb:402","bcb:instrucao-normativa-bcb:750"]}
