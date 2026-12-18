@@ -31,12 +31,12 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Comunicados](comunicados/) | 44.153 | 44.153 | 44.050 | 103 | 1990 a 2026 |
+| [Comunicados](comunicados/) | 44.155 | 44.155 | 44.052 | 103 | 1990 a 2026 |
 | [Resoluções do CMN](resolucoes-cmn/) | 5.360 | 5.360 | 826 | 4.534 | 1965 a 2026 |
 | [Cartas Circulares](cartas-circulares/) | 4.076 | 4.076 | 106 | 3.970 | 1968 a 2020 |
 | [Circulares](circulares/) | 4.038 | 4.038 | 155 | 3.883 | 1965 a 2020 |
 | [Atos do Presidente](atos-do-presidente/) | 1.395 | 1.395 | 1.394 | 1 | 1994 a 2026 |
-| [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 796 | 796 | 522 | 274 | 2020 a 2026 |
+| [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 797 | 797 | 523 | 274 | 2020 a 2026 |
 | [Atos de Diretor](atos-de-diretor/) | 709 | 709 | 707 | 2 | 1996 a 2026 |
 | [Resoluções BCB](resolucoes-bcb/) | 638 | 638 | 554 | 84 | 2020 a 2026 |
 | [Atos Normativos Conjuntos](atos-normativos-conjuntos/) | 31 | 31 | 30 | 1 | 2003 a 2026 |
@@ -47,7 +47,7 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 | [Instruções Normativas Conjuntas](instrucoes-normativas-conjuntas/) | 4 | 4 | 0 | 4 | 2021 a 2026 |
 | [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Resoluções Coremec](resolucoes-coremec/) | 1 | 1 | 1 | 0 | 2020 a 2020 |
-| **Total** | **61.275** | **61.275** | **48.417** | **12.858** |  |
+| **Total** | **61.278** | **61.278** | **48.420** | **12.858** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -59,7 +59,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 
 | Áreas | Normas |
 | --- | ---: |
-| DEORF | 18.624 |
+| DEORF | 18.625 |
 | SECRE | 11.788 |
 | DEMAB | 10.907 |
 | DEPEC | 5.053 |
@@ -70,7 +70,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | DEBAN | 803 |
 | DEPAD | 681 |
 | DESIG | 675 |
-| DEINF | 470 |
+| DEINF | 471 |
 | DECAM | 372 |
 | DELIQ | 340 |
 | DECAD | 237 |

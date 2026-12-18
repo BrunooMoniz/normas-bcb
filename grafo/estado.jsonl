@@ -49143,6 +49143,8 @@
 {"id":"bcb:comunicado:46500","caminho":"comunicados/2026/comunicado-46500.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46501","caminho":"comunicados/2026/comunicado-46501.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46502","caminho":"comunicados/2026/comunicado-46502.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46503","caminho":"comunicados/2026/comunicado-46503.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46504","caminho":"comunicados/2026/comunicado-46504.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4651","caminho":"comunicados/1995/comunicado-4651.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4652","caminho":"comunicados/1995/comunicado-4652.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4653","caminho":"comunicados/1995/comunicado-4653.md","estado":"vigente","por":[]}
@@ -55214,6 +55216,7 @@
 {"id":"bcb:instrucao-normativa-bcb:795","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0795.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:796","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0796.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:797","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0797.md","estado":"vigente","por":[]}
+{"id":"bcb:instrucao-normativa-bcb:798","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0798.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:8","caminho":"instrucoes-normativas-bcb/2020/instrucao-normativa-bcb-0008.md","estado":"revogada","por":["bcb:instrucao-normativa-bcb:49"]}
 {"id":"bcb:instrucao-normativa-bcb:80","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0080.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:81","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md","estado":"alterada","por":["bcb:instrucao-normativa-bcb:329","bcb:instrucao-normativa-bcb:396","bcb:instrucao-normativa-bcb:402","bcb:instrucao-normativa-bcb:750"]}
