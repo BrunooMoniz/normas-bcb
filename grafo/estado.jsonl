@@ -49173,6 +49173,10 @@
 {"id":"bcb:comunicado:46528","caminho":"comunicados/2026/comunicado-46528.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46529","caminho":"comunicados/2026/comunicado-46529.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4653","caminho":"comunicados/1995/comunicado-4653.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46530","caminho":"comunicados/2026/comunicado-46530.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46531","caminho":"comunicados/2026/comunicado-46531.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46532","caminho":"comunicados/2026/comunicado-46532.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46533","caminho":"comunicados/2026/comunicado-46533.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4654","caminho":"comunicados/1995/comunicado-4654.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4655","caminho":"comunicados/1995/comunicado-4655.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4656","caminho":"comunicados/1995/comunicado-4656.md","estado":"vigente","por":[]}
@@ -55246,6 +55250,7 @@
 {"id":"bcb:instrucao-normativa-bcb:8","caminho":"instrucoes-normativas-bcb/2020/instrucao-normativa-bcb-0008.md","estado":"revogada","por":["bcb:instrucao-normativa-bcb:49"]}
 {"id":"bcb:instrucao-normativa-bcb:80","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0080.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:800","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0800.md","estado":"vigente","por":[]}
+{"id":"bcb:instrucao-normativa-bcb:801","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0801.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:81","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md","estado":"alterada","por":["bcb:instrucao-normativa-bcb:329","bcb:instrucao-normativa-bcb:396","bcb:instrucao-normativa-bcb:402","bcb:instrucao-normativa-bcb:750"]}
 {"id":"bcb:instrucao-normativa-bcb:82","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0082.md","estado":"revogada","por":["bcb:instrucao-normativa-bcb:114"]}
 {"id":"bcb:instrucao-normativa-bcb:83","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0083.md","estado":"vigente","por":[]}
