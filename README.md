@@ -31,7 +31,7 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Comunicados](comunicados/) | 44.187 | 44.187 | 44.083 | 104 | 1990 a 2026 |
+| [Comunicados](comunicados/) | 44.188 | 44.188 | 44.084 | 104 | 1990 a 2026 |
 | [Resoluções do CMN](resolucoes-cmn/) | 5.361 | 5.361 | 827 | 4.534 | 1965 a 2026 |
 | [Cartas Circulares](cartas-circulares/) | 4.076 | 4.076 | 106 | 3.970 | 1968 a 2020 |
 | [Circulares](circulares/) | 4.038 | 4.038 | 155 | 3.883 | 1965 a 2020 |
@@ -47,7 +47,7 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 | [Instruções Normativas Conjuntas](instrucoes-normativas-conjuntas/) | 4 | 4 | 0 | 4 | 2021 a 2026 |
 | [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Resoluções Coremec](resolucoes-coremec/) | 1 | 1 | 1 | 0 | 2020 a 2020 |
-| **Total** | **61.318** | **61.318** | **48.459** | **12.859** |  |
+| **Total** | **61.319** | **61.319** | **48.460** | **12.859** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -61,7 +61,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | --- | ---: |
 | DEORF | 18.643 |
 | SECRE | 11.791 |
-| DEMAB | 10.918 |
+| DEMAB | 10.919 |
 | DEPEC | 5.053 |
 | DEPIN | 3.202 |
 | DENOR | 1.614 |
@@ -75,7 +75,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | DELIQ | 340 |
 | DECAD | 237 |
 
-_Números de 29/12/2026, gerados por `scripts/readme.py`._
+_Números de 30/12/2026, gerados por `scripts/readme.py`._
 <!-- acervo:fim -->
 
 A coleta completa leva cerca de um dia e segue esta ordem: resoluções, circulares, instruções normativas,
