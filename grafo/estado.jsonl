@@ -49186,6 +49186,8 @@
 {"id":"bcb:comunicado:4654","caminho":"comunicados/1995/comunicado-4654.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46540","caminho":"comunicados/2026/comunicado-46540.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:46541","caminho":"comunicados/2026/comunicado-46541.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46542","caminho":"comunicados/2026/comunicado-46542.md","estado":"vigente","por":[]}
+{"id":"bcb:comunicado:46543","caminho":"comunicados/2026/comunicado-46543.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4655","caminho":"comunicados/1995/comunicado-4655.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4656","caminho":"comunicados/1995/comunicado-4656.md","estado":"vigente","por":[]}
 {"id":"bcb:comunicado:4657","caminho":"comunicados/1995/comunicado-4657.md","estado":"vigente","por":[]}
@@ -55261,6 +55263,7 @@
 {"id":"bcb:instrucao-normativa-bcb:801","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0801.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:802","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0802.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:803","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0803.md","estado":"vigente","por":[]}
+{"id":"bcb:instrucao-normativa-bcb:804","caminho":"instrucoes-normativas-bcb/2026/instrucao-normativa-bcb-0804.md","estado":"vigente","por":[]}
 {"id":"bcb:instrucao-normativa-bcb:81","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0081.md","estado":"alterada","por":["bcb:instrucao-normativa-bcb:329","bcb:instrucao-normativa-bcb:396","bcb:instrucao-normativa-bcb:402","bcb:instrucao-normativa-bcb:750"]}
 {"id":"bcb:instrucao-normativa-bcb:82","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0082.md","estado":"revogada","por":["bcb:instrucao-normativa-bcb:114"]}
 {"id":"bcb:instrucao-normativa-bcb:83","caminho":"instrucoes-normativas-bcb/2021/instrucao-normativa-bcb-0083.md","estado":"vigente","por":[]}
@@ -60781,6 +60784,11 @@
 {"id":"bcb:resolucao-cmn:536","caminho":"resolucoes-cmn/1979/resolucao-cmn-0536.md","estado":"revogada","por":["bcb:resolucao-cmn:922"]}
 {"id":"bcb:resolucao-cmn:5360","caminho":"resolucoes-cmn/2026/resolucao-cmn-5360.md","estado":"vigente","por":[]}
 {"id":"bcb:resolucao-cmn:5361","caminho":"resolucoes-cmn/2026/resolucao-cmn-5361.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-cmn:5362","caminho":"resolucoes-cmn/2026/resolucao-cmn-5362.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-cmn:5363","caminho":"resolucoes-cmn/2026/resolucao-cmn-5363.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-cmn:5364","caminho":"resolucoes-cmn/2026/resolucao-cmn-5364.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-cmn:5365","caminho":"resolucoes-cmn/2026/resolucao-cmn-5365.md","estado":"vigente","por":[]}
+{"id":"bcb:resolucao-cmn:5366","caminho":"resolucoes-cmn/2026/resolucao-cmn-5366.md","estado":"vigente","por":[]}
 {"id":"bcb:resolucao-cmn:537","caminho":"resolucoes-cmn/1979/resolucao-cmn-0537.md","estado":"revogada","por":["bcb:resolucao-cmn:849"]}
 {"id":"bcb:resolucao-cmn:538","caminho":"resolucoes-cmn/1979/resolucao-cmn-0538.md","estado":"revogada","por":["bcb:resolucao-cmn:567"]}
 {"id":"bcb:resolucao-cmn:539","caminho":"resolucoes-cmn/1979/resolucao-cmn-0539.md","estado":"revogada","por":["bcb:resolucao-cmn:668"]}

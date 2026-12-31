@@ -31,12 +31,12 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 
 | Série | No índice oficial | Publicadas | Vigentes | Revogadas | Período |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [Comunicados](comunicados/) | 44.192 | 44.192 | 44.088 | 104 | 1990 a 2026 |
-| [Resoluções do CMN](resolucoes-cmn/) | 5.361 | 5.361 | 827 | 4.534 | 1965 a 2026 |
+| [Comunicados](comunicados/) | 44.194 | 44.194 | 44.090 | 104 | 1990 a 2026 |
+| [Resoluções do CMN](resolucoes-cmn/) | 5.366 | 5.366 | 832 | 4.534 | 1965 a 2026 |
 | [Cartas Circulares](cartas-circulares/) | 4.076 | 4.076 | 106 | 3.970 | 1968 a 2020 |
 | [Circulares](circulares/) | 4.038 | 4.038 | 155 | 3.883 | 1965 a 2020 |
 | [Atos do Presidente](atos-do-presidente/) | 1.395 | 1.395 | 1.394 | 1 | 1994 a 2026 |
-| [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 802 | 802 | 528 | 274 | 2020 a 2026 |
+| [Instruções Normativas BCB](instrucoes-normativas-bcb/) | 803 | 803 | 529 | 274 | 2020 a 2026 |
 | [Atos de Diretor](atos-de-diretor/) | 709 | 709 | 707 | 2 | 1996 a 2026 |
 | [Resoluções BCB](resolucoes-bcb/) | 640 | 640 | 556 | 84 | 2020 a 2026 |
 | [Atos Normativos Conjuntos](atos-normativos-conjuntos/) | 31 | 31 | 30 | 1 | 2003 a 2026 |
@@ -47,7 +47,7 @@ e as demais) estão lá, em `federal/`; aqui ficam só os atos do BCB e do CMN.
 | [Resoluções Coseg](resolucoes-coseg/) | 4 | 4 | 4 | 0 | 2026 a 2026 |
 | [Instruções Normativas Conjuntas](instrucoes-normativas-conjuntas/) | 4 | 4 | 0 | 4 | 2021 a 2026 |
 | [Resoluções Coremec](resolucoes-coremec/) | 1 | 1 | 1 | 0 | 2020 a 2020 |
-| **Total** | **61.323** | **61.323** | **48.464** | **12.859** |  |
+| **Total** | **61.331** | **61.331** | **48.472** | **12.859** |  |
 
 Vigentes são as que o portal não marca como revogadas nem canceladas.
 
@@ -60,11 +60,11 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | Áreas | Normas |
 | --- | ---: |
 | DEORF | 18.646 |
-| SECRE | 11.791 |
-| DEMAB | 10.920 |
+| SECRE | 11.796 |
+| DEMAB | 10.921 |
 | DEPEC | 5.053 |
-| DEPIN | 3.202 |
-| DENOR | 1.614 |
+| DEPIN | 3.203 |
+| DENOR | 1.615 |
 | DEASF | 1.230 |
 | PRESI | 922 |
 | DEBAN | 803 |
@@ -75,7 +75,7 @@ Vigentes são as que o portal não marca como revogadas nem canceladas.
 | DELIQ | 340 |
 | DECAD | 237 |
 
-_Números de 30/12/2026, gerados por `scripts/readme.py`._
+_Números de 31/12/2026, gerados por `scripts/readme.py`._
 <!-- acervo:fim -->
 
 A coleta completa leva cerca de um dia e segue esta ordem: resoluções, circulares, instruções normativas,
